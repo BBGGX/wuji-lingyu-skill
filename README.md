@@ -2,6 +2,8 @@
 
 # 无极领域.skill
 
+![无极领域.skill Hero Animation](assets/hero.gif)
+
 > *「信息差就是钱，执行力大于想法。」*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
